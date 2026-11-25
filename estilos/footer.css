@@ -1,0 +1,106 @@
+
+/* Organização do footer */
+.footer-biblioteca {
+    background-color: #8589fe;
+    color: rgb(0, 0, 0);
+    padding: 30px 6%;
+    font-family: Arial, sans-serif;
+}
+
+/* Informações da biblioteca */
+.informacoes-biblioteca-titulo {
+    font-size: 21px;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.informacoes-biblioteca p {
+    line-height: 1.5;
+    font-size: 14px;
+    font-weight: 300;
+    margin-bottom: 2px;
+}
+
+/* Títulos das colunas */
+.footer-links h5 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* Links */
+.footer-links a {
+    display: block;
+    width: fit-content;
+    color: rgb(4, 4, 4);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 300;
+    margin-bottom: 2px;
+    transition: all 0.3s ease;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+    opacity: 0.8;
+}
+
+/* Ícones */
+.contato-icones {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.contato-icones a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 50%;
+    transition: background-color 0.3s;
+}
+
+.contato-icones a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.contato-icones img {
+    width: 23px;
+    height: 23px;
+}
+
+/* Rodapé inferior */
+.footer-final {
+    border-top: 1px solid rgba(0, 0, 0, 0.4);
+    margin-top: 25px;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-final p {
+    font-size: 13px;
+    font-weight: 300;
+    margin: 0;
+}
+
+@media (max-width: 576px) {
+    .footer-biblioteca {
+        padding: 25px 20px;
+    }
+
+    .informacoes-biblioteca-titulo {
+        font-size: 19px;
+    }
+
+    .footer-links {
+        margin-top: 10px;
+    }
+}
+
+#footer-mainpage {
+    margin-top: 60px;
+}

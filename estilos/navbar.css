@@ -1,0 +1,30 @@
+.navbar-bcdas .navbar-nav {
+    gap: 15px;
+}
+
+.navbar-bcdas .nav-link {
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.navbar-bcdas .nav-link:hover { 
+    background-color: #ffffff;
+    color: rgb(0, 255, 255);
+}
+
+.navbar-bcdas {
+    background-color: #8589fe;
+}
+
+.pesquisar-botao {
+    background-color: #ffffff !important;
+}
+
+.pesquisar-botao:hover {
+    background-color: #018630 !important;
+}
+
+#navbar-mainpage {
+    margin-bottom: 40px;
+}
