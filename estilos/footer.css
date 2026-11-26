@@ -1,55 +1,53 @@
-
-/* Organização do footer */
 .footer-biblioteca {
-    background-color: #8589fe;
-    color: rgb(0, 0, 0);
-    padding: 30px 6%;
+    background-color: #741c25;
+    color: #ffffff;
+    padding: 45px 7% 20px;
     font-family: Arial, sans-serif;
 }
 
-/* Informações da biblioteca */
 .informacoes-biblioteca-titulo {
-    font-size: 21px;
+    font-size: 20px;
     line-height: 1.4;
-    margin-bottom: 10px;
+    margin-bottom: 15px;
+    font-weight: 700;
 }
 
 .informacoes-biblioteca p {
-    line-height: 1.5;
+    line-height: 1.6;
     font-size: 14px;
-    font-weight: 300;
-    margin-bottom: 2px;
+    font-weight: 400;
+    margin-bottom: 5px;
+    color: #f0e5e6;
 }
 
-/* Títulos das colunas */
 .footer-links h5 {
-    font-size: 18px;
-    font-weight: 600;
-    margin-bottom: 10px;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: #ffffff;
 }
 
-/* Links */
 .footer-links a {
     display: block;
     width: fit-content;
-    color: rgb(4, 4, 4);
+    color: #f0e5e6;
     text-decoration: none;
     font-size: 14px;
-    font-weight: 300;
-    margin-bottom: 2px;
+    font-weight: 400;
+    margin-bottom: 9px;
     transition: all 0.3s ease;
 }
 
 .footer-links a:hover {
+    color: #ffffff;
     text-decoration: underline;
-    opacity: 0.8;
+    transform: translateX(3px);
 }
 
-/* Ícones */
 .contato-icones {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 14px;
 }
 
 .contato-icones a {
@@ -59,23 +57,29 @@
     flex: 0 0 42px;
     width: 42px;
     height: 42px;
-    border: 2px solid rgb(0, 0, 0);
+    border: 1px solid rgba(255, 255, 255, 0.7);
     border-radius: 50%;
-    transition: background-color 0.3s;
+    transition: all 0.3s ease;
 }
 
 .contato-icones a:hover {
-    background-color: rgba(255, 255, 255, 0.2);
+    background-color: #ffffff;
+    transform: translateY(-3px);
 }
 
 .contato-icones img {
     width: 23px;
     height: 23px;
+    filter: brightness(0) invert(1);
+    transition: 0.3s ease;
 }
 
-/* Rodapé inferior */
+.contato-icones a:hover img {
+    filter: none;
+}
+
 .footer-final {
-    border-top: 1px solid rgba(0, 0, 0, 0.4);
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
     margin-top: 25px;
     padding-top: 20px;
     text-align: center;
@@ -83,13 +87,15 @@
 
 .footer-final p {
     font-size: 13px;
-    font-weight: 300;
+    font-weight: 400;
+    color: #e8d5d7;
     margin: 0;
 }
 
+
 @media (max-width: 576px) {
     .footer-biblioteca {
-        padding: 25px 20px;
+        padding: 30px 25px 20px;
     }
 
     .informacoes-biblioteca-titulo {
@@ -104,3 +110,40 @@
 #footer-mainpage {
     margin-top: 60px;
 }
+
+.apoio-biblioteca {
+    background-color: #ffffff;
+    padding: 35px 6%;
+    text-align: center;
+}
+
+.logos-apoiadores {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 250px;
+    flex-wrap: wrap;
+}
+
+.logos-apoiadores img {
+    width: 150px;
+    height: 100px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.logos-apoiadores img:hover {
+    transform: scale(1.08);
+}
+
+@media (max-width: 576px) {
+    .logos-apoiadores {
+        gap: 25px;
+    }
+
+    .logos-apoiadores img {
+        width: 110px;
+        height: 80px;
+    }
+}
+
