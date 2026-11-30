@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bcdas-digital-biblioteca.pauloricardodelai.workers.dev/sitemap.xml
