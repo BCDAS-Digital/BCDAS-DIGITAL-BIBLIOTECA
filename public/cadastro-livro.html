@@ -1,0 +1,491 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de livros</title>
+
+    <link rel="stylesheet" href="estilos/navbar.css">
+    <link rel="stylesheet" href="estilos/footer.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous" defer></script>
+
+    <link rel="stylesheet" href="estilos/acervo.css">
+    <link rel="stylesheet" href="estilos/cadastro-livro.css">
+</head>
+<body>
+    <header>
+        <img src="imagens/BCDA Logo.png" alt="BCDAS Digital" width="250" class="ms-3">
+        <div id="navbar-mainpage"></div>
+    </header>
+
+    <main class="acervo cadastro-livro">
+
+        <p id="carregando-cadastro" class="text-center py-5" role="status">
+            Verificando autorização...
+        </p>
+
+        <div id="conteudo-cadastro" hidden>
+
+            <section class="acervo-introducao">
+                <h1 id="titulo-pagina-livro">Cadastro de livros</h1>
+
+                <p id="descricao-pagina-livro">
+                    Adicione novas obras ao acervo da Biblioteca
+                    Desembargador Amaral e Silva.
+                </p>
+            </section>
+
+            <section
+                class="cadastro-card mb-4"
+                id="verificacao-livro-existente"
+                hidden
+            >
+
+                <h2>Verificar livro existente</h2>
+
+                <p>
+                    Antes de cadastrar uma nova obra,
+                    verifique se esta edição já pertence ao acervo.
+                </p>
+
+                <form id="form-verificacao-isbn">
+
+                    <label for="pesquisa-isbn" class="form-label">
+                        ISBN do livro
+                    </label>
+
+                    <div class="input-group">
+
+                        <input
+                            type="text"
+                            class="form-control"
+                            id="pesquisa-isbn"
+                            maxlength="25"
+                            placeholder="Informe o ISBN do livro"
+                            required
+                        >
+
+                        <button
+                            type="submit"
+                            class="btn acervo-botao"
+                            id="verificar-isbn"
+                        >
+                            Verificar
+                        </button>
+
+                    </div>
+
+                    <div class="form-text">
+                        Informe o ISBN-10 ou ISBN-13 da edição.
+                    </div>
+
+                </form>
+
+                <div
+                    id="mensagem-verificacao-isbn"
+                    class="alert mt-3"
+                    role="status"
+                    hidden
+                ></div>
+
+                <div id="resultado-verificacao-isbn" hidden>
+
+                    <hr class="my-4">
+
+                    <div class="verificacao-resultado">
+
+                        <img
+                            id="verificacao-capa"
+                            alt="Capa do livro localizado"
+                            hidden
+                        >
+
+                        <div class="verificacao-informacoes">
+
+                            <h3 id="verificacao-titulo"></h3>
+
+                            <p id="verificacao-autores"></p>
+
+                            <p id="verificacao-editora"></p>
+
+                            <p id="verificacao-codigo"></p>
+
+                            <p>
+                                <strong>Exemplares no acervo:</strong>
+
+                                <span id="verificacao-quantidade"></span>
+                            </p>
+
+                            <a
+                                id="verificacao-adicionar"
+                                href="gerenciar-acervo.html"
+                                class="btn acervo-botao"
+                            >
+                                Adicionar exemplares
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <hr class="my-4">
+
+                <p class="mb-2">
+                    O livro não possui ISBN?
+                </p>
+
+                <a
+                    href="gerenciar-acervo.html"
+                    class="btn acervo-botao-secundario"
+                >
+                    Pesquisar por título ou autor
+                </a>
+
+            </section>
+
+            <section class="cadastro-card">
+
+                <h2>Informações da obra</h2>
+
+                <p class="text-muted">
+                    Os campos marcados com * são obrigatórios.
+                </p>
+
+                <form id="form-cadastro-livro">
+
+                    <div class="row g-4">
+
+                        <div class="col-12">
+                            <label for="titulo-livro" class="form-label">
+                                Título *
+                            </label>
+
+                            <input
+                                type="text"
+                                class="form-control"
+                                id="titulo-livro"
+                                maxlength="255"
+                                placeholder="Informe o título do livro"
+                                required
+                            >
+                        </div>
+
+                        <div class="col-12">
+
+                            <label for="pesquisa-autor" class="form-label">
+                                Autores *
+                            </label>
+
+                            <div class="input-group">
+
+                                <input
+                                    type="search"
+                                    class="form-control"
+                                    id="pesquisa-autor"
+                                    maxlength="200"
+                                    placeholder="Pesquise um autor pelo nome"
+                                    autocomplete="off"
+                                >
+
+                                <button
+                                    type="button"
+                                    class="btn acervo-botao"
+                                    id="pesquisar-autor"
+                                >
+                                    Pesquisar
+                                </button>
+
+                            </div>
+
+                            <div
+                                id="resultado-autores"
+                                class="lista-autores mt-2"
+                                hidden
+                            ></div>
+
+                            <div class="mt-3">
+
+                                <button
+                                    type="button"
+                                    class="btn acervo-botao-secundario"
+                                    id="novo-autor"
+                                >
+                                    + Novo autor
+                                </button>
+
+                            </div>
+
+                            <div id="form-novo-autor" class="novo-autor mt-3" hidden>
+
+                                <label for="nome-autor" class="form-label">
+                                    Nome do novo autor
+                                </label>
+
+                                <div class="input-group">
+
+                                    <input
+                                        type="text"
+                                        class="form-control"
+                                        id="nome-autor"
+                                        maxlength="200"
+                                        placeholder="Informe o nome do autor"
+                                    >
+
+                                    <button
+                                        type="button"
+                                        class="btn acervo-botao"
+                                        id="adicionar-autor"
+                                    >
+                                        Adicionar
+                                    </button>
+
+                                </div>
+
+                                <p class="form-text mb-0">
+                                    O autor será registrado ao cadastrar o livro.
+                                </p>
+
+                            </div>
+
+                            <div class="autores-selecionados mt-3">
+
+                                <strong>Autores selecionados:</strong>
+
+                                <div id="autores-livro" class="mt-2"></div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="col-12 col-md-6">
+
+                            <label for="categoria-livro" class="form-label">
+                                Categoria *
+                            </label>
+
+                            <select
+                                class="form-select"
+                                id="categoria-livro"
+                                required
+                            >
+                                <option value="">
+                                    Selecione uma categoria
+                                </option>
+                            </select>
+
+                        </div>
+
+                        <div class="col-12 col-md-6">
+
+                            <label for="editora-livro" class="form-label">
+                                Editora
+                            </label>
+
+                            <input
+                                type="text"
+                                class="form-control"
+                                id="editora-livro"
+                                maxlength="150"
+                                placeholder="Informe a editora"
+                            >
+
+                        </div>
+
+                        <div class="col-12 col-md-6">
+
+                            <label for="ano-livro" class="form-label">
+                                Ano de publicação
+                            </label>
+
+                            <input
+                                type="number"
+                                class="form-control"
+                                id="ano-livro"
+                                min="1"
+                                step="1"
+                                placeholder="Ex.: 2020"
+                            >
+
+                        </div>
+
+                        <div class="col-12 col-md-6">
+
+                            <label for="isbn-livro" class="form-label">
+                                ISBN
+                            </label>
+
+                            <input
+                                type="text"
+                                class="form-control"
+                                id="isbn-livro"
+                                maxlength="25"
+                                placeholder="ISBN-10 ou ISBN-13"
+                            >
+
+                            <div class="form-text">
+                                Deixe em branco caso o livro não possua ISBN.
+                            </div>
+
+                        </div>
+                        <div class="col-12 col-md-6" id="campo-quantidade-livro">
+
+                            <label for="quantidade-livro" class="form-label">
+                                Quantidade de exemplares *
+                            </label>
+
+                            <input
+                                type="number"
+                                class="form-control"
+                                id="quantidade-livro"
+                                min="1"
+                                max="2147483647"
+                                step="1"
+                                value="1"
+                                required
+                            >
+
+                            <div class="form-text">
+                                Informe quantos exemplares desta edição
+                                estão sendo cadastrados.
+                            </div>
+
+                        </div>
+                        <div class="col-12">
+
+                            <label for="sinopse-livro" class="form-label">
+                                Sinopse
+                            </label>
+
+                            <textarea
+                                class="form-control"
+                                id="sinopse-livro"
+                                rows="5"
+                                maxlength="5000"
+                                placeholder="Escreva uma breve descrição da obra..."
+                            ></textarea>
+
+                        </div>
+
+                        <div class="col-12">
+
+                            <label for="capa-livro" class="form-label">
+                                Capa do livro
+                            </label>
+
+                            <input
+                                type="file"
+                                class="form-control"
+                                id="capa-livro"
+                                accept="image/jpeg,image/png,image/webp"
+                            >
+
+                            <div class="form-text">
+                                Formatos JPG, PNG e WEBP. Tamanho máximo de 2 MB.
+                            </div>
+
+                            <div class="cadastro-preview mt-3">
+
+                                <img
+                                    id="preview-capa"
+                                    alt="Pré-visualização da capa"
+                                    hidden
+                                >
+
+                            </div>
+
+                            <div id="campo-remover-capa" class="form-check mt-3" hidden>
+
+                                <input
+                                    type="checkbox"
+                                    class="form-check-input"
+                                    id="remover-capa-livro"
+                                >
+
+                                <label
+                                    for="remover-capa-livro"
+                                    class="form-check-label"
+                                >
+                                    Remover a capa atual
+                                </label>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div
+                        id="mensagem-cadastro"
+                        class="alert mt-4"
+                        role="status"
+                        hidden
+                    ></div>
+
+                    <hr class="my-4">
+
+                    <div class="cadastro-acoes">
+
+                        <a
+                            href="admin-acervo.html"
+                            class="btn acervo-botao-secundario"
+                            id="voltar-formulario-livro"
+                        >
+                            Voltar ao painel
+                        </a>
+
+                        <button
+                            type="reset"
+                            class="btn acervo-botao-secundario"
+                            id="limpar-campos-livro"
+                        >
+                            Limpar campos
+                        </button>
+
+                        <button
+                            type="submit"
+                            class="btn acervo-botao"
+                            id="cadastrar-livro"
+                        >
+                            Cadastrar livro
+                        </button>
+
+                        <a
+                            href="gerenciar-acervo.html"
+                            class="btn acervo-botao-secundario"
+                        >
+                            Gerenciar acervo
+                        </a>
+
+                    </div>
+
+                </form>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <script type="text/javascript" src="scripts/loadings.js"></script>
+
+    <footer>
+        <div id="footer-mainpage"></div>
+    </footer>
+
+    <script src="scripts/pesquisa.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="scripts/supabase-config.js"></script>
+    <script src="scripts/autenticacao-acervo.js"></script>
+    <script src="scripts/acervo-service.js"></script>
+    <script src="scripts/edicao-livro.js"></script>
+    <script src="scripts/verificacao-isbn.js"></script>
+    <script src="scripts/cadastro-livro.js"></script>
+    
+</body>
+
+</html>
