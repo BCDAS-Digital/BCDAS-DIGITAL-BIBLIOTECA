@@ -89,21 +89,47 @@ const protegerPaginaAcervo = async () => {
 
 const solicitarRecuperacaoSenha = async (email) => {
 
+    const ambienteLocal = [
+
+        "localhost",
+
+        "127.0.0.1"
+
+    ].includes(window.location.hostname);
+
+
+    const paginaRecuperacao = ambienteLocal
+
+        ? "recuperar-senha.html"
+
+        : "recuperar-senha";
+
+
     const enderecoRecuperacao = new URL(
-        "recuperar-senha.html",
+
+        paginaRecuperacao,
+
         window.location.href
+
     ).href;
+
 
     const { error } = await supabaseClient
 
         .auth
 
         .resetPasswordForEmail(
+
             email.trim(),
+
             {
+
                 redirectTo: enderecoRecuperacao
+
             }
+
         );
+
 
     if (error) {
 
