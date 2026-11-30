@@ -1,0 +1,271 @@
+
+.acervo {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 0 50px;
+    color: #292323;
+    font-family: Arial, sans-serif;
+}
+
+.acervo-introducao {
+    max-width: 800px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.acervo h1 {
+    margin-bottom: 18px;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.acervo p {
+    line-height: 1.6;
+}
+
+.acervo-pesquisa {
+    padding: 25px;
+    border: 1px solid #f0dada;
+    border-radius: 8px;
+    background-color: #fff5f5;
+}
+
+.acervo-pesquisa h2 {
+    color: #b32626;
+    font-weight: bold;
+}
+
+.acervo-pesquisa label {
+    font-weight: bold;
+}
+
+.acervo-pesquisa .form-control:focus,
+.acervo-pesquisa .form-select:focus {
+    border-color: #b32626;
+    box-shadow: 0 0 0 3px rgba(179, 38, 38, 0.12);
+}
+
+.acervo-botao {
+    color: #fff;
+    border: 1px solid #b32626;
+    background-color: #b32626;
+}
+
+.acervo-botao:hover,
+.acervo-botao:focus-visible {
+    color: #fff;
+    border-color: #700000;
+    background-color: #700000;
+}
+
+.acervo-botao-secundario {
+    color: #b32626;
+    border: 1px solid #b32626;
+    background-color: #fff;
+}
+
+.acervo-botao-secundario:hover,
+.acervo-botao-secundario:focus-visible {
+    color: #fff;
+    border-color: #b32626;
+    background-color: #b32626;
+}
+
+.acervo-cabecalho {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #f0dada;
+}
+
+.acervo-cabecalho h2 {
+    margin: 0;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+#quantidade-livros {
+    color: #666;
+    font-size: 14px;
+}
+
+.livro-card {
+    display: flex;
+    height: 100%;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid #ddd;
+    border-top: 4px solid #b32626;
+    border-radius: 8px;
+    background-color: #fff;
+}
+
+.livro-capa {
+    display: flex;
+    height: 240px;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: #f5f2f2;
+}
+
+.livro-capa img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.livro-sem-capa {
+    color: #666;
+    font-size: 14px;
+    text-align: center;
+}
+
+.livro-conteudo {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.livro-conteudo h3 {
+    margin-bottom: 12px;
+    color: #b32626;
+    font-size: 20px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.livro-conteudo p {
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.livro-autor {
+    color: #555;
+}
+
+.livro-categoria {
+    color: #666;
+    font-size: 14px;
+}
+
+.livro-acoes {
+    margin-top: auto;
+    padding-top: 15px;
+}
+
+.acervo-paginacao {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.acervo-paginacao[hidden] {
+    display: none;
+}
+
+#mensagem-acervo {
+    color: #666;
+}
+
+#tentar-novamente:not([hidden]) {
+    display: block;
+}
+
+.acervo-informacoes {
+    padding: 22px 25px;
+    border-left: 4px solid #b32626;
+    background-color: #fff5f5;
+}
+
+.acervo-informacoes h2 {
+    margin-bottom: 12px;
+    color: #b32626;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.acervo-informacoes p {
+    margin-bottom: 12px;
+}
+
+.acervo-informacoes a {
+    color: #b32626;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.acervo-informacoes a:hover,
+.acervo-informacoes a:focus-visible {
+    color: #700000;
+    text-decoration: underline;
+}
+
+#modal-livro .modal-title {
+    color: #b32626;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+#modal-livro .modal-body {
+    overflow-wrap: anywhere;
+}
+
+#modal-capa .livro-capa {
+    height: 300px;
+    border-radius: 8px;
+}
+
+#modal-sinopse {
+    white-space: pre-wrap;
+}
+
+@media (max-width: 576px) {
+    .acervo {
+        width: 92%;
+        padding-top: 20px;
+    }
+
+    .acervo h1 {
+        font-size: 30px;
+    }
+
+    .acervo-cabecalho h2 {
+        font-size: 26px;
+    }
+
+    .acervo-pesquisa {
+        padding: 18px;
+    }
+
+    .livro-capa {
+        height: 220px;
+    }
+}
+
+.acervo-administracao a {
+    color: #b32626;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.acervo-administracao a:hover,
+.acervo-administracao a:focus-visible {
+    color: #700000;
+    text-decoration: underline;
+}
+
+.livro-quantidade {
+    color: #b32626;
+    font-size: 14px;
+    font-weight: bold;
+}

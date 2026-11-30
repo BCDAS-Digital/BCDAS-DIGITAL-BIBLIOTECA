@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Área administrativa</title>
+
+    <link rel="stylesheet" href="estilos/navbar.css">
+    <link rel="stylesheet" href="estilos/footer.css">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous" defer></script>
+
+    <link rel="stylesheet" href="estilos/login-acervo.css">
+</head>
+<body>
+    <header>
+        <img src="imagens/BCDA Logo.png" alt="BCDAS Digital" width="250" class="ms-3">
+        <div id="navbar-mainpage"></div>
+    </header>
+
+    <main class="login-acervo">
+
+        <section class="login-introducao">
+            <h1>Área administrativa</h1>
+
+            <p>
+                Acesso exclusivo aos responsáveis pelo acervo
+                da Biblioteca Desembargador Amaral e Silva.
+            </p>
+        </section>
+
+        <section class="login-card">
+
+            <h2>Entrar</h2>
+
+            <form id="form-login-acervo">
+
+                <div class="mb-3">
+                    <label for="email-login" class="form-label">
+                        E-mail
+                    </label>
+
+                    <input
+                        type="email"
+                        class="form-control"
+                        id="email-login"
+                        placeholder="Digite seu e-mail"
+                        autocomplete="username"
+                        required
+                    >
+                </div>
+
+                <div class="mb-3">
+                    <label for="senha-login" class="form-label">
+                        Senha
+                    </label>
+
+                    <div class="input-group">
+
+                        <input
+                            type="password"
+                            class="form-control"
+                            id="senha-login"
+                            placeholder="Digite sua senha"
+                            autocomplete="current-password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="btn login-botao-secundario"
+                            id="mostrar-senha"
+                            aria-pressed="false"
+                        >
+                            Mostrar
+                        </button>
+
+                    </div>
+                </div>
+
+                <div class="text-end mb-4">
+                    <button
+                        type="button"
+                        class="login-link"
+                        id="esqueci-senha"
+                    >
+                        Esqueci minha senha
+                    </button>
+                </div>
+
+                <div
+                    id="mensagem-login"
+                    class="alert"
+                    role="status"
+                    hidden
+                ></div>
+
+                <button
+                    type="submit"
+                    class="btn login-botao w-100"
+                    id="botao-login"
+                >
+                    Entrar
+                </button>
+
+            </form>
+
+            <hr class="my-4">
+
+            <div class="text-center">
+                <a href="acervo.html" class="login-link">
+                    Voltar ao acervo
+                </a>
+            </div>
+
+        </section>
+
+        <section class="login-informacoes mt-4">
+            <p>
+                Área restrita aos funcionários autorizados
+                pela biblioteca.
+            </p>
+        </section>
+
+    </main>
+
+    <script type="text/javascript" src="scripts/loadings.js"></script>
+
+    <footer>
+        <div id="footer-mainpage"></div>
+    </footer>
+
+    <script src="scripts/pesquisa.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="scripts/supabase-config.js"></script>
+    <script src="scripts/autenticacao-acervo.js"></script>
+    <script src="scripts/login-acervo.js"></script>
+</body>
+
+</html>

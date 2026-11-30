@@ -1,0 +1,142 @@
+.gerenciamento-acoes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 12px;
+}
+
+.gerenciamento-card {
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-top: 4px solid #b32626;
+    border-radius: 8px;
+    background-color: #fff;
+}
+
+.gerenciamento-tabela {
+    margin-bottom: 0;
+}
+
+.gerenciamento-tabela th {
+    padding: 15px;
+    color: #292323;
+    background-color: #fff5f5;
+    vertical-align: middle;
+}
+
+.gerenciamento-tabela td {
+    padding: 15px;
+    vertical-align: middle;
+}
+
+.gerenciamento-livro {
+    min-width: 180px;
+}
+
+.gerenciamento-livro strong {
+    display: block;
+    margin-bottom: 5px;
+    color: #b32626;
+    overflow-wrap: anywhere;
+}
+
+.gerenciamento-livro span {
+    display: block;
+    color: #666;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.gerenciamento-quantidade {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.gerenciamento-sem-exemplares {
+    color: #b32626;
+}
+
+.gerenciamento-botoes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.gerenciamento-botoes button {
+    min-width: 40px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.movimentacao-resumo {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 15px;
+    border-left: 4px solid #b32626;
+    background-color: #fff5f5;
+}
+
+.movimentacao-resumo strong {
+    color: #b32626;
+    font-size: 24px;
+}
+
+#modal-movimentacao .modal-title {
+    color: #b32626;
+    font-weight: bold;
+}
+
+#modal-movimentacao label {
+    font-weight: bold;
+}
+
+#modal-movimentacao .form-control:focus,
+#modal-movimentacao .form-select:focus {
+    border-color: #b32626;
+    box-shadow: 0 0 0 3px rgba(179, 38, 38, 0.12);
+}
+
+.movimentacao-entrada {
+    color: #198754;
+    font-weight: bold;
+}
+
+.movimentacao-saida {
+    color: #b32626;
+    font-weight: bold;
+}
+
+@media (max-width: 576px) {
+    .gerenciamento-card {
+        padding: 15px;
+    }
+
+    .gerenciamento-acoes {
+        flex-direction: column;
+    }
+
+    .gerenciamento-acoes .btn {
+        width: 100%;
+    }
+
+    .gerenciamento-tabela td,
+    .gerenciamento-tabela th {
+        padding: 10px;
+    }
+}
+
+.gerenciamento-editar {
+    min-width: 70px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.gerenciamento-tabela .gerenciamento-botoes {
+    min-width: 170px;
+}
