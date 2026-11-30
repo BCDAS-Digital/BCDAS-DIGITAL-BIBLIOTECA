@@ -60,6 +60,18 @@ foreach ($pasta in $pastas) {
 
 }
 
+# Criar a pagina inicial padrao da hospedagem.
+
+$paginaInicial = Join-Path $destino "inicial.html"
+
+if (Test-Path $paginaInicial) {
+
+    Copy-Item `
+        -Path $paginaInicial `
+        -Destination (Join-Path $destino "index.html") `
+        -Force
+
+}
 
 Write-Host ""
 
