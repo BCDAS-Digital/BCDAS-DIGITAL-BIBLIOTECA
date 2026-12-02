@@ -1,0 +1,5 @@
+https://bcdas-digital-biblioteca.balneariocamboriu.workers.dev/inicial
+https://bcdas-digital-biblioteca.balneariocamboriu.workers.dev/acervo
+https://bcdas-digital-biblioteca.balneariocamboriu.workers.dev/doacoes
+https://bcdas-digital-biblioteca.balneariocamboriu.workers.dev/projetos
+https://bcdas-digital-biblioteca.balneariocamboriu.workers.dev/contato
