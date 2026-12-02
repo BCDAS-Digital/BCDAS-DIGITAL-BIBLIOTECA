@@ -3,23 +3,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
     <url>
-        <loc>https://bcdas-digital-biblioteca.pauloricardodelai.workers.dev/inicial</loc>
+        <loc>https://bcdas-digital-biblioteca.balneariocamboriu.workers.dev/inicial</loc>
     </url>
 
     <url>
-        <loc>https://bcdas-digital-biblioteca.pauloricardodelai.workers.dev/acervo</loc>
+        <loc>https://bcdas-digital-biblioteca.balneariocamboriu.workers.dev/acervo</loc>
     </url>
 
     <url>
-        <loc>https://bcdas-digital-biblioteca.pauloricardodelai.workers.dev/doacoes</loc>
+        <loc>https://bcdas-digital-biblioteca.balneariocamboriu.workers.dev/doacoes</loc>
     </url>
 
     <url>
-        <loc>https://bcdas-digital-biblioteca.pauloricardodelai.workers.dev/projetos</loc>
+        <loc>https://bcdas-digital-biblioteca.balneariocamboriu.workers.dev/projetos</loc>
     </url>
 
     <url>
-        <loc>https://bcdas-digital-biblioteca.pauloricardodelai.workers.dev/contato</loc>
+        <loc>https://bcdas-digital-biblioteca.balneariocamboriu.workers.dev/contato</loc>
     </url>
 
 </urlset>

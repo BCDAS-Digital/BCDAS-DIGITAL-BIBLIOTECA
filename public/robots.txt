@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://bcdas-digital-biblioteca.pauloricardodelai.workers.dev/sitemap.xml
+Sitemap: https://bcdas-digital-biblioteca.balneariocamboriu.workers.dev/sitemap.xml
