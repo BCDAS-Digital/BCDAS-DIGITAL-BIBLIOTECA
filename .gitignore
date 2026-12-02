@@ -1,21 +1,16 @@
-# Credenciais e configurações privadas
 .env
 .env.*
 !.env.example
 
-# Backups
 backups/
 BCDAS-BACKUPS/
 *.dump
 *.backup
 
-# Dependências
 node_modules/
 
-# Arquivos temporários
 *.tmp
 *.log
 
-# Configurações locais
 .DS_Store
 Thumbs.db

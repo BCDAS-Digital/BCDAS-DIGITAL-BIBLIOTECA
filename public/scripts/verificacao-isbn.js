@@ -1,7 +1,6 @@
 let verificacaoIsbnEmAndamento = false;
 
 
-// Exibe mensagens da consulta.
 
 const exibirMensagemVerificacao = (texto, tipo) => {
     const mensagem = document.getElementById(
@@ -16,7 +15,6 @@ const exibirMensagemVerificacao = (texto, tipo) => {
 };
 
 
-// Oculta os resultados anteriores.
 
 const limparVerificacaoIsbn = () => {
     document.getElementById(
@@ -37,7 +35,6 @@ const limparVerificacaoIsbn = () => {
 };
 
 
-// Apresenta o livro encontrado.
 
 const apresentarLivroExistente = (livro) => {
     document.getElementById(
@@ -63,7 +60,6 @@ const apresentarLivroExistente = (livro) => {
     ).textContent = livro.quantidade_exemplares;
 
 
-    // Apresenta a capa, quando existir.
 
     const imagem = document.getElementById(
         "verificacao-capa"
@@ -84,7 +80,6 @@ const apresentarLivroExistente = (livro) => {
     }
 
 
-    // Configura o acesso à movimentação.
 
     document.getElementById(
         "verificacao-adicionar"
@@ -104,7 +99,6 @@ const apresentarLivroExistente = (livro) => {
 };
 
 
-// Realiza a pesquisa pelo ISBN.
 
 const verificarLivroExistente = async (e) => {
     e.preventDefault();
@@ -154,7 +148,6 @@ const verificarLivroExistente = async (e) => {
         }
 
 
-        // Preenche o ISBN no formulário principal.
 
         document.getElementById(
             "isbn-livro"
@@ -200,7 +193,6 @@ const verificarLivroExistente = async (e) => {
 };
 
 
-// Inicializa a área de verificação.
 
 const iniciarVerificacaoIsbn = () => {
     if (modoEdicaoLivro) {

@@ -6,7 +6,6 @@ let requisicaoAcervo = 0;
 const livrosPorPagina = 12;
 
 
-// Cria um elemento HTML com classe e texto
 const criarElementoAcervo = (tag, classe, texto) => {
     const elemento = document.createElement(tag);
 
@@ -22,7 +21,6 @@ const criarElementoAcervo = (tag, classe, texto) => {
 };
 
 
-// Cria a imagem de capa de uma obra
 const criarCapaLivro = (livro) => {
     const capa = criarElementoAcervo("div", "livro-capa");
     const endereco = obterCapaLivro(livro.capa);
@@ -57,7 +55,6 @@ const criarCapaLivro = (livro) => {
 };
 
 
-// Exibe as informações completas de uma obra
 const exibirDetalhesLivro = (livro) => {
     document.getElementById("modal-titulo").textContent =
         livro.titulo;
@@ -95,7 +92,6 @@ const exibirDetalhesLivro = (livro) => {
 };
 
 
-// Cria o cartão de uma obra
 const criarCardLivro = (livro) => {
     const coluna = criarElementoAcervo(
         "div",
@@ -185,7 +181,6 @@ const criarCardLivro = (livro) => {
 };
 
 
-// Insere as categorias no campo de seleção
 const carregarCategoriasAcervo = async () => {
     const filtro = document.getElementById("filtro-categoria");
 
@@ -219,7 +214,6 @@ const carregarCategoriasAcervo = async () => {
 };
 
 
-// Atualiza a quantidade e os controles de paginação
 const atualizarPaginacaoAcervo = (total) => {
     totalPaginasAcervo = Math.max(
         1,
@@ -245,7 +239,6 @@ const atualizarPaginacaoAcervo = (total) => {
 };
 
 
-// Busca e apresenta as obras do banco de dados
 const carregarLivrosAcervo = async () => {
     const requisicaoAtual = ++requisicaoAcervo;
 
@@ -330,14 +323,12 @@ const carregarLivrosAcervo = async () => {
 };
 
 
-// Retorna à primeira página ao alterar os filtros
 const pesquisarAcervo = () => {
     paginaAcervo = 1;
     carregarLivrosAcervo();
 };
 
 
-// Configura os eventos da página
 const iniciarAcervo = () => {
     const formulario = document.getElementById("form-pesquisa-acervo");
     const categoria = document.getElementById("filtro-categoria");
