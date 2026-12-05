@@ -2,10 +2,24 @@
 .env.*
 !.env.example
 
+secrets/
+credentials/
+credenciais/
+
+backup/
 backups/
 BCDAS-BACKUPS/
 *.dump
 *.backup
+*.sql.gz
+
+*.pem
+*.key
+*.p12
+*.pfx
+
+.dev.vars
+.dev.vars.*
 
 node_modules/
 
@@ -14,22 +28,3 @@ node_modules/
 
 .DS_Store
 Thumbs.db
-
-.env
-.env.*
-!.env.example
-
-secrets/
-credentials/
-credenciais/
-
-backup/
-backups/
-*.dump
-*.backup
-
-*.pem
-*.key
-
-.dev.vars
-.dev.vars.*
