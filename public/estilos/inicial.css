@@ -29,6 +29,7 @@
     flex: 1;
 }
 
+.texto-apresentacao h1,
 .texto-apresentacao h2 {
     font-size: 28px;
     font-weight: bold;
