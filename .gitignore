@@ -14,3 +14,22 @@ node_modules/
 
 .DS_Store
 Thumbs.db
+
+.env
+.env.*
+!.env.example
+
+secrets/
+credentials/
+credenciais/
+
+backup/
+backups/
+*.dump
+*.backup
+
+*.pem
+*.key
+
+.dev.vars
+.dev.vars.*
