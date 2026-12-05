@@ -1,5 +1,5 @@
-https://bcdas-digital-biblioteca.balneariocamboriu.workers.dev/inicial
-https://bcdas-digital-biblioteca.balneariocamboriu.workers.dev/acervo
-https://bcdas-digital-biblioteca.balneariocamboriu.workers.dev/doacoes
-https://bcdas-digital-biblioteca.balneariocamboriu.workers.dev/projetos
-https://bcdas-digital-biblioteca.balneariocamboriu.workers.dev/contato
+https://bcdas-digital.netlify.app/inicial
+https://bcdas-digital.netlify.app/acervo
+https://bcdas-digital.netlify.app/doacoes
+https://bcdas-digital.netlify.app/projetos
+https://bcdas-digital.netlify.app/contato
