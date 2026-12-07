@@ -684,13 +684,21 @@ contribuir para a organização do acervo,
 a divulgação das atividades institucionais e
 o acesso da comunidade às informações da biblioteca.
 
-## 17. Equipe de desenvolvimento
+## 17. Acesso rápido
+
+- [Sistema Web em produção](https://bcdas-digital.netlify.app/)
+- [Repositório do projeto](https://github.com/BCDAS-Digital/BCDAS-DIGITAL-BIBLIOTECA)
+- [Instalação e execução local](#8-instalação-e-execução-local)
+- [Evidências em vídeo](https://drive.google.com/file/d/1vniJVAK2QBr1S2spiOCxTAWi4DSHB9uO/view?usp=sharing)
+- [Divulgação do projeto](https://www.linkedin.com/feed/update/urn:li:activity:7535451522101440512/)
+
+## 18. Equipe de desenvolvimento
 
 - Rodrigo Lunardon Moraes
 - Paulo Ricardo Delai
 - Eduardo de Carvalho Ramos
 
-## 18. Informações acadêmicas
+## 19. Informações acadêmicas
 
 Instituição de ensino:
 Universidade do Vale do Itajaí (UNIVALI).
